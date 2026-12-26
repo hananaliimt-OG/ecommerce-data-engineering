@@ -19,7 +19,19 @@ The project uses the Brazilian E-Commerce Public Dataset by Olist.
 
 ## Project Architecture
 
-The project follows a Medallion Architecture with separate batch and streaming pipelines.
+### Architecture Diagram
+
+See the complete architecture diagram here:
+
+[View Project Architecture](docs/architecture-diagram.md)
+
+### Batch Pipeline
+
+Olist CSV → Python → Azure Bronze → PySpark → Silver → Gold
+
+### Streaming Pipeline
+
+Kafka Producer → Kafka → Spark Structured Streaming → Azure Bronze → Silver → Gold
 
 ### Batch Pipeline
 
