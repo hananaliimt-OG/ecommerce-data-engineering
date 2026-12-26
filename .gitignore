@@ -20,3 +20,7 @@ __pycache__/
 
 # Temporary files
 *.log
+
+# Raw and processed local datasets
+data/raw/
+data/processed/
